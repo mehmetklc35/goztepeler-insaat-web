@@ -110,3 +110,21 @@ nav li{border-bottom:1px solid var(--line)}nav a{display:block;padding:14px 0}.m
 .cards,.pgrid,.cards3,.fgrid{grid-template-columns:1fr}.reflogos{grid-template-columns:repeat(2,1fr)}
 .cform .frow{grid-template-columns:1fr}.slide h1{font-size:28px}.slide p{font-size:16px}
 .sec-head h2,.pagebanner h1{font-size:26px}.topbar .l{display:none}}
+/* logo lockup */
+.logo{display:flex;align-items:center;gap:12px}
+.logo img{height:52px;width:auto}
+.logo .ltext{display:flex;flex-direction:column;line-height:1.05}
+.logo .ltext b{font-size:19px;letter-spacing:1px;color:var(--dark)}
+.logo .ltext small{font-size:10.5px;letter-spacing:2px;color:var(--red);font-weight:700}
+.flogo{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.flogo img{height:48px;width:auto}
+.flogo span{display:flex;flex-direction:column;line-height:1.05}
+.flogo b{font-size:18px;letter-spacing:1px;color:#fff}
+.flogo small{font-size:10px;letter-spacing:2px;color:var(--red);font-weight:700}
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.gitem{border-radius:8px;overflow:hidden;height:180px;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.gitem img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.gitem:hover img{transform:scale(1.1)}
+@media(max-width:980px){.gallery{grid-template-columns:repeat(3,1fr)}.logo .ltext b{font-size:16px}}
+@media(max-width:640px){.gallery{grid-template-columns:repeat(2,1fr)}.logo img{height:42px}.logo .ltext small{font-size:9px}}
